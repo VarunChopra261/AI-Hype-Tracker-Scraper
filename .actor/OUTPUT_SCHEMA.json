@@ -1,0 +1,175 @@
+{
+    "actorSpecification": 1,
+    "fields": {},
+    "views": {
+        "overview": {
+            "title": "Trending AI Items",
+            "description": "Daily trending AI repositories, models, and news ranked by virality score",
+            "transformation": {
+                "fields": [
+                    "rank",
+                    "name",
+                    "source",
+                    "type",
+                    "virality_score",
+                    "virality_tier",
+                    "url",
+                    "description"
+                ]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "rank": {
+                        "label": "#",
+                        "format": "number"
+                    },
+                    "name": {
+                        "label": "Name",
+                        "format": "text"
+                    },
+                    "source": {
+                        "label": "Source",
+                        "format": "text"
+                    },
+                    "type": {
+                        "label": "Type",
+                        "format": "text"
+                    },
+                    "virality_score": {
+                        "label": "Score",
+                        "format": "number"
+                    },
+                    "virality_tier": {
+                        "label": "Tier",
+                        "format": "text"
+                    },
+                    "url": {
+                        "label": "Link",
+                        "format": "link"
+                    },
+                    "description": {
+                        "label": "Description",
+                        "format": "text"
+                    }
+                }
+            }
+        },
+        "github": {
+            "title": "GitHub Repositories",
+            "description": "Trending GitHub repositories with star metrics",
+            "transformation": {
+                "fields": [
+                    "rank",
+                    "name",
+                    "language",
+                    "stars",
+                    "forks",
+                    "stars_today",
+                    "virality_score",
+                    "url",
+                    "description"
+                ]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "rank": {
+                        "label": "#",
+                        "format": "number"
+                    },
+                    "name": {
+                        "label": "Repository",
+                        "format": "text"
+                    },
+                    "language": {
+                        "label": "Language",
+                        "format": "text"
+                    },
+                    "stars": {
+                        "label": "\u2b50 Stars",
+                        "format": "number"
+                    },
+                    "forks": {
+                        "label": "\ud83c\udf74 Forks",
+                        "format": "number"
+                    },
+                    "stars_today": {
+                        "label": "Today",
+                        "format": "number"
+                    },
+                    "virality_score": {
+                        "label": "Score",
+                        "format": "number"
+                    },
+                    "url": {
+                        "label": "Link",
+                        "format": "link"
+                    },
+                    "description": {
+                        "label": "Description",
+                        "format": "text"
+                    }
+                }
+            }
+        },
+        "huggingface": {
+            "title": "HuggingFace Models",
+            "description": "Trending AI models from HuggingFace",
+            "transformation": {
+                "fields": [
+                    "rank",
+                    "name",
+                    "author",
+                    "model_type",
+                    "likes",
+                    "downloads",
+                    "virality_score",
+                    "url",
+                    "tags"
+                ]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "rank": {
+                        "label": "#",
+                        "format": "number"
+                    },
+                    "name": {
+                        "label": "Model",
+                        "format": "text"
+                    },
+                    "author": {
+                        "label": "Author",
+                        "format": "text"
+                    },
+                    "model_type": {
+                        "label": "Type",
+                        "format": "text"
+                    },
+                    "likes": {
+                        "label": "\u2764\ufe0f Likes",
+                        "format": "number"
+                    },
+                    "downloads": {
+                        "label": "\ud83d\udce5 Downloads",
+                        "format": "number"
+                    },
+                    "virality_score": {
+                        "label": "Score",
+                        "format": "number"
+                    },
+                    "url": {
+                        "label": "Link",
+                        "format": "link"
+                    },
+                    "tags": {
+                        "label": "Tags",
+                        "format": "array"
+                    }
+                }
+            }
+        }
+    }
+}

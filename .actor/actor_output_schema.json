@@ -1,0 +1,33 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "AI Hype Tracker Output",
+    "description": "Daily trending AI repositories, models, and news ranked by virality score",
+    "type": "object",
+    "properties": {
+        "overview": {
+            "type": "string",
+            "title": "Trending AI Items 🔥",
+            "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+        },
+        "github": {
+            "type": "string",
+            "title": "GitHub Repositories 💻",
+            "template": "{{links.apiDefaultDatasetUrl}}/items?view=github"
+        },
+        "huggingface": {
+            "type": "string",
+            "title": "HuggingFace Models 🤗",
+            "template": "{{links.apiDefaultDatasetUrl}}/items?view=huggingface"
+        },
+        "dashboard": {
+            "type": "string",
+            "title": "HTML Dashboard 📊",
+            "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/dashboard.html"
+        },
+        "stats": {
+            "type": "string",
+            "title": "Statistics 📈",
+            "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/stats.json"
+        }
+    }
+}

@@ -1,0 +1,47 @@
+{
+    "title": "AI Hype Tracker",
+    "description": "Scrape trending AI repos, models, products and news. Generate a daily virality-ranked dashboard for newsletters, YouTube content, and Medium posts.",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "scrapeGithub": {
+            "title": "Scrape GitHub Trending",
+            "type": "boolean",
+            "description": "Scrape trending repositories from GitHub",
+            "default": true
+        },
+        "scrapeHuggingFace": {
+            "title": "Scrape Hugging Face",
+            "type": "boolean",
+            "description": "Scrape trending and new models from Hugging Face",
+            "default": true
+        },
+        "scrapeNews": {
+            "title": "Scrape AI News",
+            "type": "boolean",
+            "description": "Scrape AI news from RSS feeds and Hacker News",
+            "default": true
+        },
+        "englishOnly": {
+            "title": "English Only",
+            "type": "boolean",
+            "description": "Filter out non-English content",
+            "default": true
+        },
+        "maxItems": {
+            "title": "Max Items",
+            "type": "integer",
+            "description": "Maximum number of items to return (0 for all)",
+            "default": 0,
+            "minimum": 0
+        },
+        "outputFormat": {
+            "title": "Output Format",
+            "type": "string",
+            "description": "Format for the dashboard output",
+            "enum": ["json", "html", "markdown", "all"],
+            "default": "all"
+        }
+    },
+    "required": []
+}

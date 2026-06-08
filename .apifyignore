@@ -1,0 +1,56 @@
+# Dependencies
+node_modules
+node_modules/
+**/node_modules
+**/node_modules/
+__pycache__
+__pycache__/
+**/__pycache__
+*.pyc
+.venv
+.venv/
+venv
+venv/
+
+# Frontend (not needed for Apify actor)
+frontend
+frontend/
+frontend/**
+
+# API (not needed for Apify actor)
+api
+api/
+api/**
+
+# Local output
+output
+output/
+output/**
+
+# Environment files
+.env
+.env.local
+*.env
+
+# IDE
+.vscode
+.vscode/
+.idea
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Startup scripts (local only)
+start.bat
+start.sh
+
+# Temp files
+*.zip
+temp_*
+
+# Git
+.git
+.git/
+.gitignore
